@@ -157,6 +157,17 @@
               <option>Clé en main</option>
             </select>
           </div>
+          <details class="form-field full" style="border:1px solid #d5d9d5;padding:18px;border-radius:6px">
+            <summary style="cursor:pointer;font-weight:700">Préciser mon terrain et mes besoins (facultatif)</summary>
+            <p>Répondez seulement aux questions dont vous connaissez déjà la réponse.</p>
+            <div class="form-field"><label for="surface-terrain">Surface du terrain (m²)</label><input id="surface-terrain" name="surface_terrain" type="number" min="1" inputmode="numeric" placeholder="Ex. 600"></div>
+            <div class="form-field"><label for="pente-terrain">Comment est le terrain ?</label><select id="pente-terrain" name="pente_terrain"><option value="">Je ne sais pas encore</option><option>Plutôt plat</option><option>En pente</option></select></div>
+            <div class="form-field"><label for="acces-terrain">Accès au terrain pour les véhicules</label><select id="acces-terrain" name="acces_terrain"><option value="">Je ne sais pas encore</option><option>Accès apparemment facile</option><option>Accès à vérifier ou étroit</option></select></div>
+            <div class="form-field"><label for="raccordements">Raccordements à l’eau, à l’électricité et à l’assainissement</label><select id="raccordements" name="raccordements"><option value="">Je ne sais pas encore</option><option>Terrain raccordé</option><option>Raccordements à prévoir</option><option>Certains raccordements sont disponibles</option></select></div>
+            <div class="form-field"><label for="prestations-souhaitees">Travaux ou prestations à prévoir</label><textarea id="prestations-souhaitees" name="prestations_souhaitees" placeholder="Ex. garage, terrasse, cuisine, fondations ou raccordements"></textarea></div>
+            <div class="form-field"><label for="documents-terrain">Avez-vous des documents sur le terrain ?</label><select id="documents-terrain" name="documents_terrain"><option value="">Je ne sais pas encore</option><option>Oui, je pourrai les transmettre plus tard</option><option>Pas encore</option></select></div>
+            <p>Ces renseignements servent à préparer le premier échange ; les travaux et la faisabilité seront confirmés après étude.</p>
+          </details>
           <div class="form-field full">
             <label for="message">Votre demande</label
             ><textarea
